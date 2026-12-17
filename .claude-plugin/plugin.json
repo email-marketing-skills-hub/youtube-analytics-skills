@@ -1,0 +1,28 @@
+{
+  "name": "youtube-analytics-skills",
+  "displayName": "YouTube Analytics - Automations.app",
+  "version": "1.0.0",
+  "description": "Analyze YouTube Studio and authorized channel reports to find what's driving reach, watch time, retention and subscribers. Compare Shorts with long-form carefully, design title and thumbnail tests, and measure website traffic without overstating attribution. Includes 10 instruction-only skills.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "YouTube Analytics",
+    "YouTube Studio",
+    "YouTube Shorts",
+    "audience retention",
+    "watch time",
+    "YouTube CTR",
+    "video analytics",
+    "traffic sources",
+    "thumbnail testing",
+    "channel growth",
+    "YouTube Reporting API",
+    "Automations.app"
+  ]
+}
