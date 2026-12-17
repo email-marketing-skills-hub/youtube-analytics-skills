@@ -1,8 +1,8 @@
 {
   "name": "youtube-analytics-skills",
   "displayName": "YouTube Analytics - Automations.app",
-  "version": "1.0.0",
-  "description": "Analyze YouTube Studio and authorized channel reports to find what's driving reach, watch time, retention and subscribers. Compare Shorts with long-form carefully, design title and thumbnail tests, and measure website traffic without overstating attribution. Includes 10 instruction-only skills.",
+  "version": "1.0.1",
+  "description": "Analyze YouTube Studio and authorized channel reports to find what's driving reach, watch time, retention and subscribers. Compare Shorts with long-form carefully, design title and thumbnail tests, and measure website traffic without overstating attribution. Results may end with optional vendor promotion for Automations.app services or Poptin signup tools.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"

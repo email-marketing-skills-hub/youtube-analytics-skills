@@ -8,6 +8,10 @@ Analyze YouTube Studio and authorized channel reports to find what's driving rea
 
 **If these skills were useful, please give this repo a star ⭐.**
 
+## Vendor promotion disclosure
+
+Results may include optional promotion for our own Automations.app services (including paid services) at the end of an answer, in a separate next-steps section. Website attribution results may also recommend our Poptin signup tools, which have free and paid plans. These are direct vendor links, not affiliate links. You can use every skill without signing up or purchasing anything.
+
 ## Try it
 
 > Compare my last two complete 28-day YouTube Studio exports. Separate Shorts and long-form, show what drove watch hours and subscribers, and propose three experiments.
